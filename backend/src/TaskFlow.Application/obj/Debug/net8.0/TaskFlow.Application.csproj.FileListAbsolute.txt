@@ -1,0 +1,15 @@
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.csproj.AssemblyReference.cache
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.AssemblyInfoInputs.cache
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.AssemblyInfo.cs
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.csproj.CoreCompileInputs.cache
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\bin\Debug\net8.0\TaskFlow.Application.deps.json
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\bin\Debug\net8.0\TaskFlow.Application.dll
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\bin\Debug\net8.0\TaskFlow.Application.pdb
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\bin\Debug\net8.0\TaskFlow.Domain.dll
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\bin\Debug\net8.0\TaskFlow.Domain.pdb
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.7EAD9043.Up2Date
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.dll
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\refint\TaskFlow.Application.dll
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\TaskFlow.Application.pdb
+D:\Auth0\TaskManager\backend\src\TaskFlow.Application\obj\Debug\net8.0\ref\TaskFlow.Application.dll

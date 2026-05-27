@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Auth0\\TaskManager\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AA07668-1DB7-4367-9C95-3720A0FCEDF4}|src\\TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.infrastructure\\auth\\auth0loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AA07668-1DB7-4367-9C95-3720A0FCEDF4}|src\\TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|solutionrelative:src\\taskflow.infrastructure\\auth\\auth0loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|solutionrelative:src\\taskflow.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|solutionrelative:src\\taskflow.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|solutionrelative:src\\taskflow.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|solutionrelative:src\\taskflow.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|d:\\auth0\\taskmanager\\backend\\src\\taskflow.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE28AEB1-4966-4C22-ACF1-43262662B02F}|src\\TaskFlow.Api\\TaskFlow.Api.csproj|solutionrelative:src\\taskflow.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Auth0LoginService.cs",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Infrastructure\\Auth\\Auth0LoginService.cs",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Infrastructure\\Auth\\Auth0LoginService.cs",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Infrastructure\\Auth\\Auth0LoginService.cs",
+              "RelativeToolTip": "src\\TaskFlow.Infrastructure\\Auth\\Auth0LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T10:05:43.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\TaskFlow.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T10:05:32.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "src\\TaskFlow.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:43:33.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Api\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "src\\TaskFlow.Api\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAArwEkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:43:19.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Api\\appsettings.json",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\appsettings.json",
+              "RelativeToolTip": "src\\TaskFlow.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T07:03:17.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\TaskFlow.Api\\appsettings.Development.json",
+              "ToolTip": "D:\\Auth0\\TaskManager\\backend\\src\\TaskFlow.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\TaskFlow.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T07:01:28.658Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
